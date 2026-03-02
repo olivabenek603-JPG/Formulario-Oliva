@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Generador de CV Creativo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>✨ Generador de Curriculum Vitae</h1>
+
+    <input type="text" id="nombre" placeholder="Nombre completo">
+    <input type="text" id="profesion" placeholder="Profesión">
+    <input type="email" id="email" placeholder="Correo electrónico">
+    <input type="text" id="telefono" placeholder="Teléfono">
+
+    <textarea id="perfil" placeholder="Perfil profesional"></textarea>
+    <textarea id="experiencia" placeholder="Experiencia laboral"></textarea>
+    <textarea id="educacion" placeholder="Educación"></textarea>
+    <textarea id="habilidades" placeholder="Habilidades (separadas por coma)"></textarea>
+
+    <button type="button" onclick="generarPDF()">Descargar PDF</button>
+</div>
+
+<!-- Librería jsPDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
